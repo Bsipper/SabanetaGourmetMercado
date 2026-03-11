@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Sabaneta Gourmet Mercado - Premium Quality, Authentic Flavors. Discover our fresh produce, artisanal bakery, and exclusive deli.">
+    <title>Sabaneta Gourmet Mercado</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="top-banner">GRAND OPENING COMING SOON</div>
+    <header id="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <a href="#hero">Sabaneta</a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#features">Market</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#contact">Visit Us</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content fade-in-up">
+                <h1>Authentic Flavors, <br><span>Premium Quality.</span></h1>
+                <p>Experience a vibrant Latin American gourmet market right in your neighborhood. Fresh produce,
+                    artisanal baked goods, and exclusive savory cuts.</p>
+                <a href="#features" class="btn btn-primary">Explore The Market</a>
+            </div>
+        </section>
+
+        <section id="features" class="features-section section-padding">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>Our Departments</h2>
+                    <p>Only the freshest, highest quality items handpicked for your family.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card fade-in-up" style="animation-delay: 0.1s;"
+                        onclick="openDepartmentModal('Fresh Produce', 'assets/produce.png', 'Locally sourced, organic seasonal vegetables and exotic fruits bursting with flavor.')">
+                        <div class="feature-img-wrapper">
+                            <img src="assets/produce.png" alt="Fresh Organic Produce" loading="lazy">
+                        </div>
+                        <div class="feature-info">
+                            <h3>Fresh Produce</h3>
+                            <p>Locally sourced, organic seasonal vegetables and exotic fruits bursting with flavor.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card fade-in-up" style="animation-delay: 0.2s;"
+                        onclick="openDepartmentModal('Artisanal Bakery', 'assets/bakery.png', 'Hand-crafted sourdough breads, warm croissants, and delicate pastries baked daily.')">
+                        <div class="feature-img-wrapper">
+                            <img src="assets/bakery.png" alt="Artisanal Bakery" loading="lazy">
+                        </div>
+                        <div class="feature-info">
+                            <h3>Artisanal Bakery</h3>
+                            <p>Hand-crafted sourdough breads, warm croissants, and delicate pastries baked daily.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card fade-in-up" style="animation-delay: 0.3s;"
+                        onclick="openDepartmentModal('Exclusive Deli', 'assets/deli.png', 'Imported cheeses, cured meats, and gourmet specialties for the perfect charcuterie.')">
+                        <div class="feature-img-wrapper">
+                            <img src="assets/deli.png" alt="Upscale Deli" loading="lazy">
+                        </div>
+                        <div class="feature-info">
+                            <h3>Exclusive Deli</h3>
+                            <p>Imported cheeses, cured meats, and gourmet specialties for the perfect charcuterie.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="container about-grid">
+                <div class="about-text fade-in-right">
+                    <h2>Rooted in Tradition</h2>
+                    <p>At Sabaneta Gourmet Mercado, we believe that food is not just sustenance; it's a celebration of
+                        culture, family, and life. Founded by passionate food lovers, our market serves as a bridge,
+                        bringing authentic Latin American flavors and the highest quality ingredients to your table.</p>
+                    <p>Our commitment is simple: unparalleled freshness, exceptional service, and a beautiful shopping
+                        experience that delights the senses.</p>
+                    <a href="#contact" class="btn btn-secondary">Get Directions</a>
+                </div>
+                <div class="about-image fade-in-left">
+                    <img src="assets/hero.png" alt="Market Interior" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-padding">
+            <div class="container fade-in">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Visit Us Today</h2>
+                        <p>Open Monday - Sunday | 8:00 AM - 9:00 PM</p>
+                        <p><strong>Address:</strong> Calle 70 sur 38-80, Sabaneta, Antioquia, COLOMBIA</p>
+                        <p><strong>Phone:</strong> <a href="tel:3103893822">310-389-3822</a></p>
+                        <p><strong>Email:</strong> <a
+                                href="mailto:info@sabanetagourmet.com">info@sabanetagourmet.com</a></p>
+                    </div>
+                    <div class="contact-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Calle%2070%20sur%2038-80,%20Sabaneta,%20Antioquia,%20COLOMBIA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            allowfullscreen="" loading="lazy" title="Google Maps Location"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">
+                Sabaneta
+            </div>
+            <p>&copy; 2026 Sabaneta Gourmet Mercado. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Department Modal -->
+    <div id="departmentModal" class="modal">
+        <div class="modal-content fade-in-up">
+            <span class="close-modal" aria-label="Close Modal">&times;</span>
+            <div class="modal-body text-center">
+                <img id="modalImg" src="" alt="Department">
+                <h2 id="modalTitle">Department</h2>
+                <p id="modalDesc">Details coming soon...</p>
+                <div style="margin-top: 1.5rem;">
+                    <button class="btn btn-primary close-modal-btn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
